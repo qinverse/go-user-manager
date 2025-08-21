@@ -1,0 +1,25 @@
+server:
+  app_name: "go-user-manager"
+  mode: "debug"
+  addr: ":8080"
+
+database:
+  mysql:
+    host: "localhost"
+    port: 3306
+    user: "root"
+    password: "123456"
+    dbname: "payment"
+    charset: "utf8mb4"
+    parse_time: true
+    max_idle_conns: 10
+    max_open_conns: 100
+    conn_max_lifetime: 3600
+
+log:
+  level: "info"
+  filename: "storage/logs/app.log"
+  max_size: 100
+  max_backups: 10
+  max_age: 30
+  compress: true
